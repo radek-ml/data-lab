@@ -2,16 +2,16 @@
 
 A public portfolio that introduces my projects and links to interactive notebooks and apps.
 
-**Live site:** https://radek-dev.github.io/data-lab/
+**Live site:** https://radek-ml.github.io/data-lab/
 
 The site is a static [Astro](https://astro.build) gallery and navigation hub. It does not run Python itself; each project card links out to where the work is hosted:
 
 | Content | Hosted on |
 | :-- | :-- |
 | Portfolio site | GitHub Pages (built from this repo) |
-| [marimo](https://marimo.io) notebooks | [molab](https://molab.marimo.io) previews of public GitHub repos ([marimo-notebooks](https://github.com/radek-dev/marimo-notebooks)) |
-| [Quarto](https://quarto.org) notebooks and [Typst](https://typst.app) math notes (PDF) | GitHub Pages ([quarto-notebooks](https://github.com/radek-dev/quarto-notebooks)) |
-| [Streamlit](https://streamlit.io) apps | Streamlit Community Cloud ([streamlit-apps](https://github.com/radek-dev/streamlit-apps)) |
+| [marimo](https://marimo.io) notebooks | [molab](https://molab.marimo.io) previews of public GitHub repos ([marimo-notebooks](https://github.com/radek-ml/marimo-notebooks)) |
+| [Quarto](https://quarto.org) notebooks and [Typst](https://typst.app) math notes (PDF) | GitHub Pages ([quarto-notebooks](https://github.com/radek-ml/quarto-notebooks)) |
+| [Streamlit](https://streamlit.io) apps | Streamlit Community Cloud ([streamlit-apps](https://github.com/radek-ml/streamlit-apps)) |
 | Source code | Public GitHub repositories |
 
 ## Commands

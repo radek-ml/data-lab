@@ -34,8 +34,8 @@ export const projects: Project[] = [
     result: 'Compare linear, ranked, binary, categorical, latent and adjusted associations, including nonlinear dependence that Pearson can miss.',
     dataNotes: 'Synthetic data only. Examples illustrate interpretation, not causal effects. Polychoric estimation assumes latent normal variables.',
     links: {
-      notebook: 'https://molab.marimo.io/github/radek-dev/marimo-notebooks/blob/main/correlation_measures/summary.py/wasm?mode=edit&show-code=true',
-      source: 'https://github.com/radek-dev/marimo-notebooks/tree/main/correlation_measures',
+      notebook: 'https://molab.marimo.io/github/radek-ml/marimo-notebooks/blob/main/correlation_measures/summary.py/wasm?mode=edit&show-code=true',
+      source: 'https://github.com/radek-ml/marimo-notebooks/tree/main/correlation_measures',
     },
   },
   {
@@ -51,8 +51,8 @@ export const projects: Project[] = [
     result: 'With the default settings, average sales peak in April and bottom out in October.',
     dataNotes: 'Synthetic data generated in the notebook; no real data. Runs in the browser via /wasm.',
     links: {
-      notebook: 'https://molab.marimo.io/github/radek-dev/marimo-notebooks/blob/main/sales_trends.py/wasm',
-      source: 'https://github.com/radek-dev/marimo-notebooks',
+      notebook: 'https://molab.marimo.io/github/radek-ml/marimo-notebooks/blob/main/sales_trends.py/wasm',
+      source: 'https://github.com/radek-ml/marimo-notebooks',
     },
   },
   {
@@ -69,7 +69,7 @@ export const projects: Project[] = [
     dataNotes: 'Synthetic data generated in the app, with no personal information. Well-separated groups make this easier than real data.',
     links: {
       app: 'https://customer-segments-demo.streamlit.app/',
-      source: 'https://github.com/radek-dev/streamlit-apps',
+      source: 'https://github.com/radek-ml/streamlit-apps',
     },
   },
   {
@@ -85,8 +85,8 @@ export const projects: Project[] = [
     result: 'With the default settings, the trend-plus-seasonality model has an MAE of 5.4, against 14.5 for seasonal naive and 21.1 for naive.',
     dataNotes: 'Synthetic data generated in the notebook, so results will differ on real series. Runs in the browser via /wasm.',
     links: {
-      notebook: 'https://molab.marimo.io/github/radek-dev/marimo-notebooks/blob/main/forecasting.py/wasm',
-      source: 'https://github.com/radek-dev/marimo-notebooks',
+      notebook: 'https://molab.marimo.io/github/radek-ml/marimo-notebooks/blob/main/forecasting.py/wasm',
+      source: 'https://github.com/radek-ml/marimo-notebooks',
     },
   },
   {
@@ -102,8 +102,8 @@ export const projects: Project[] = [
     result: 'A scorecard and plots show which measure fits which data type, with computed examples of misleading coefficients.',
     dataNotes: 'Synthetic data generated in the notebook, with a seed control and a CSV download. Descriptive only: no p-values, and no causal claims.',
     links: {
-      notebook: 'https://molab.marimo.io/github/radek-dev/marimo-notebooks/blob/main/correlation_measures/synthetic_playground.py/wasm?mode=edit&show-code=true',
-      source: 'https://github.com/radek-dev/marimo-notebooks/tree/main/correlation_measures',
+      notebook: 'https://molab.marimo.io/github/radek-ml/marimo-notebooks/blob/main/correlation_measures/synthetic_playground.py/wasm?mode=edit&show-code=true',
+      source: 'https://github.com/radek-ml/marimo-notebooks/tree/main/correlation_measures',
     },
   },
   {
@@ -119,8 +119,8 @@ export const projects: Project[] = [
     result: 'Skewness falls from about 2.0 at n = 1 to about 0.1 at n = 200.',
     dataNotes: 'Synthetic exponential data with a fixed seed. Reproduce with uv sync && uv run quarto render.',
     links: {
-      article: 'https://radek-dev.github.io/quarto-notebooks/clt.html',
-      source: 'https://github.com/radek-dev/quarto-notebooks',
+      article: 'https://radek-ml.github.io/quarto-notebooks/clt.html',
+      source: 'https://github.com/radek-ml/quarto-notebooks',
     },
   },
   {
@@ -136,8 +136,8 @@ export const projects: Project[] = [
     result: 'A starting map of repositories, government, domain-specific and cloud sources, plus a six-point checklist for responsible reuse.',
     dataNotes: 'No data is bundled; every entry links to its source. A curated sample, not exhaustive, and licences must be confirmed on each source. Reproduce with uv sync && uv run quarto render.',
     links: {
-      article: 'https://radek-dev.github.io/quarto-notebooks/ml-data-sources.html',
-      source: 'https://github.com/radek-dev/quarto-notebooks',
+      article: 'https://radek-ml.github.io/quarto-notebooks/ml-data-sources.html',
+      source: 'https://github.com/radek-ml/quarto-notebooks',
     },
   },
   {
@@ -153,8 +153,8 @@ export const projects: Project[] = [
     result: 'The interval width shrinks in proportion to 1/√n, so quadrupling the sample size halves it.',
     dataNotes: 'Illustrative numbers only. Source and build instructions are available in the linked repository.',
     links: {
-      mathNote: 'https://radek-dev.github.io/quarto-notebooks/papers/confidence-intervals.pdf',
-      source: 'https://github.com/radek-dev/quarto-notebooks/blob/main/papers/confidence-intervals.typ',
+      mathNote: 'https://radek-ml.github.io/quarto-notebooks/papers/confidence-intervals.pdf',
+      source: 'https://github.com/radek-ml/quarto-notebooks/blob/main/papers/confidence-intervals.typ',
     },
   },
 ];

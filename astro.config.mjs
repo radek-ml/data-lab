@@ -3,6 +3,6 @@ import { defineConfig } from 'astro/config';
 
 // https://astro.build/config
 export default defineConfig({
-  site: 'https://radek-dev.github.io',
+  site: 'https://radek-ml.github.io',
   base: '/data-lab',
 });
