@@ -68,7 +68,7 @@ export const projects: Project[] = [
     result: 'With k = 3 the app recovers three distinct, similar-sized groups: high spenders, frequent visitors and low-spend shoppers.',
     dataNotes: 'Synthetic data generated in the app, with no personal information. Well-separated groups make this easier than real data.',
     links: {
-      app: 'https://customer-segments-demo.streamlit.app/',
+      app: 'https://data-lab-customer-segments.streamlit.app/',
       source: 'https://github.com/radek-ml/streamlit-apps',
     },
   },
