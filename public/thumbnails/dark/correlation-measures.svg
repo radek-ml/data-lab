@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Scatter plot showing linear and nonlinear association">
-  <rect width="128" height="128" rx="18" fill="#10243a"/>
+  <rect width="128" height="128" rx="18" fill="#132c4d"/>
   <path d="M24 24V101H104" fill="none" stroke="#526982" stroke-width="2"/>
   <path d="M31 88 47 74 61 78 76 54 93 39" fill="none" stroke="#c3a9ed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
   <g fill="#c3a9ed">
