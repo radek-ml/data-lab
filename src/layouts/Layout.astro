@@ -39,6 +39,7 @@ const links = [
     <meta name="twitter:image" content={socialImage.href} />
     <meta name="twitter:image:alt" content="Data Lab: machine learning, data science and statistics, with a flask and bar chart logo." />
     <link rel="icon" type="image/svg+xml" href={`${base}/logo.svg`} data-light-href={`${base}/logo.svg`} data-dark-href={`${base}/logo-dark.svg`} />
+    <meta name="theme-color" content="#0a1a33" />
     <title>{pageTitle}</title>
     <script is:inline>
       (function () {
@@ -46,6 +47,7 @@ const links = [
         try { saved = localStorage.getItem('theme'); } catch (e) {}
         var dark = saved ? saved === 'dark' : true;
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#0a1a33' : '#f3f0fa';
       })();
     </script>
   </head>
@@ -99,12 +101,16 @@ const links = [
         const href = root.dataset.theme === 'dark' ? icon?.dataset.darkHref : icon?.dataset.lightHref;
         if (icon && href && icon.getAttribute('href') !== href) icon.setAttribute('href', href);
       };
+      const syncThemeColor = () => {
+        document.querySelector<HTMLMetaElement>('meta[name="theme-color"]')!.content = root.dataset.theme === 'dark' ? '#0a1a33' : '#f3f0fa';
+      };
       toggle.addEventListener('click', () => {
         const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
         root.dataset.theme = next;
         try { localStorage.setItem('theme', next); } catch {}
         sync();
         syncFavicon();
+        syncThemeColor();
       });
       syncFavicon();
       sync();
@@ -144,13 +150,13 @@ const links = [
     --muted: #9bb0c9;
     --accent: #9bdcff;
     --accent-dark: #276b9a;
-    --border: #29415b;
-    --surface: #10243a;
-    --bg: #071321;
-    --card: #0c1c2e;
-    --tint: #15324b;
+    --border: #2d4c73;
+    --surface: #132c4d;
+    --bg: #0a1a33;
+    --card: #0e2240;
+    --tint: #183a60;
     --tint-fg: #c8e9ff;
-    --header-bg: rgba(10, 26, 43, .94);
+    --header-bg: rgba(12, 30, 56, .94);
     --header-fg: #e4efff;
     --nav-muted: #c1d3e8;
     --header-border: rgba(195, 226, 255, .16);
@@ -176,9 +182,14 @@ const links = [
     color: var(--fg);
     background: var(--bg);
   }
-  :root[data-theme='dark'] body {
+  :root[data-theme='dark'] body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
     background-image:
-      radial-gradient(ellipse at 50% 8rem, rgba(39, 107, 154, .22), transparent 42rem),
+      radial-gradient(ellipse at 50% 8rem, rgba(39, 107, 154, .3), transparent 42rem),
       radial-gradient(ellipse at 86% 44rem, rgba(20, 81, 95, .12), transparent 38rem),
       radial-gradient(circle at 3% 25%, rgba(195, 223, 255, .8) 0 1px, transparent 2px),
       radial-gradient(circle at 97% 53%, rgba(165, 208, 255, .48) 0 1px, transparent 2px),
@@ -201,9 +212,13 @@ const links = [
       radial-gradient(circle at 70% 76%, rgba(195, 223, 255, .5) 0 1px, transparent 2px),
       radial-gradient(circle at 77% 13%, rgba(195, 223, 255, .9) 0 1.2px, rgba(195, 223, 255, .24) 2px, transparent 4px);
     background-repeat: no-repeat;
-    background-attachment: fixed;
   }
-  :root[data-theme='light'] body {
+  :root[data-theme='light'] body::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
     background-image:
       radial-gradient(ellipse at 50% 8rem, rgba(140, 106, 183, .24), transparent 42rem),
       radial-gradient(ellipse at 86% 44rem, rgba(153, 129, 195, .15), transparent 38rem),
@@ -251,7 +266,6 @@ const links = [
       radial-gradient(ellipse 11px 1.4px at 77% 13%, rgba(104, 75, 141, .88), transparent),
       radial-gradient(ellipse 1.4px 11px at 77% 13%, rgba(104, 75, 141, .88), transparent);
     background-repeat: no-repeat;
-    background-attachment: fixed;
   }
   h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; }
   h2 { font-size: 1.75rem; margin: 3rem 0 1.25rem; }
