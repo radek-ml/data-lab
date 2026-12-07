@@ -44,7 +44,11 @@ const links = [
     <script is:inline>
       (function () {
         var saved = null;
-        try { saved = localStorage.getItem('theme'); } catch (e) {}
+        try {
+          var q = new URLSearchParams(location.search).get('theme');
+          if (q === 'light' || q === 'dark') localStorage.setItem('theme', q);
+          saved = localStorage.getItem('theme');
+        } catch (e) {}
         var dark = saved ? saved === 'dark' : true;
         document.documentElement.dataset.theme = dark ? 'dark' : 'light';
         document.querySelector('meta[name="theme-color"]').content = dark ? '#0a1a33' : '#f3f0fa';
